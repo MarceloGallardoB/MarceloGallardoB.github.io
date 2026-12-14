@@ -25,6 +25,20 @@ These notes are my own write-up of the courses I took, not a transcript of them.
     Notes for the course Econometrics (ECON 240A, Part I), taught by Michael Jansson in Fall 2026. They cover probability theory, random variables and distributions, expectation, moments and generating functions, common families of distributions and exponential families, random vectors, conditioning and independence, random samples and sampling distributions, point estimation, sufficiency and UMVU estimation, and hypothesis testing, including optimal tests. The main reference is Casella and Berger (2024).
   </details>
 
+* Economic Theory (Part I: Choice Theory), UC Berkeley, 2026  
+  Professor [Shachar Kariv](https://eml.berkeley.edu/~kariv/), and written by [Marcelo Gallardo](https://marcelogallardob.github.io/).  
+  <details>
+    <summary>Summary | <a href="{{ "/files/phd/econ201a/econ201a_choice_theory.pdf" | relative_url }}" target="_blank">Lecture Notes</a></summary>
+    Notes for the course Economic Theory (ECON 201A, Part I), taught by Shachar Kariv in Fall 2026. They cover preferences, utility and choice, with continuity, monotonicity, convexity, homotheticity, quasi-linearity and separability; the consumer's problem and demand; classic demand theory, with duality, Shephard's lemma and Roy's identity, the Slutsky equation and integrability; revealed preference, GARP and Afriat's theorem; and choice under risk and uncertainty, with the expected utility representation theorem, the Allais paradox, betweenness, and subjective probability following Savage and Anscombe-Aumann. The appendices cover Starmer (2000), Debreu's representation theorem, smooth preferences, the envelope theorem, and temptation and self-control. The main reference is Mas-Colell, Whinston and Green (1995).
+  </details>
+
+* Economic Theory (Part II: General Equilibrium), UC Berkeley, 2026  
+  Professor [Chris Shannon](https://eml.berkeley.edu/~cshannon/), and written by [Marcelo Gallardo](https://marcelogallardob.github.io/).  
+  <details>
+    <summary>Summary | <a href="{{ "/files/phd/econ201a/econ201a_general_equilibrium.pdf" | relative_url }}" target="_blank">Lecture Notes</a></summary>
+    Notes for the course Economic Theory (ECON 201A, Part II), taught by Chris Shannon in Fall 2026. They cover exchange economies and the Edgeworth box, Pareto optimality and the core, competitive equilibrium and the two welfare theorems, Robinson Crusoe and private ownership production economies, existence of equilibrium, uniqueness and the Sonnenschein-Mantel-Debreu theorem, and general equilibrium under uncertainty, with contingent commodities and Arrow-Debreu equilibrium, risk sharing, sequential trade and Radner equilibrium, and asset markets. The appendices cover Brown and Matzkin (1996) on testable restrictions of equilibrium and the deferred proofs. The main reference is Mas-Colell, Whinston and Green (1995).
+  </details>
+
 * Game Theory, PUCP, 2025  
   Professor [César Martinelli](https://sites.google.com/site/martinellicesar/home), and written by [Marcelo Gallardo](https://marcelogallardob.github.io/).  
   <details>
