@@ -97,9 +97,6 @@ permalink: /research/
     We study optimal transport with integer flows and heterogeneous quadratic regularization, and give the exact threshold up to which a unique linear-optimal plan stays integer-optimal. A residual-cycle formula separates the continuous directional derivative from a positive finite-step correction, so the integer threshold strictly exceeds the continuous one and normalized thresholds decrease to it under population replication. We also establish monotone comparative statics for integer optima and sharp rounding bounds.
   </details>
 
-* Dynamic Programming and Production Networks: Continuous Families of Contractions with Discontinuous Fixed Points, 2026  
-  [Marcelo Gallardo](https://marcelogallardob.github.io/) and Gabriel Orellano.
-
 ---
 
 ### Papers
